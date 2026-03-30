@@ -4,6 +4,7 @@
 
 - 🧑🏻‍💻 [En#](https://github.com/orgs/EnsharpSejong) (2023 - Present)
 - 📖 Software Department, Sejong Univ. (2020.3 - 2021.5, 2023.2 - 2026.2)
+  - Summa Cum Laude · GPA 4.27/4.5 (Major 4.43/4.5)
 - 🚀 Space Operations Unit - ROKAF (2021.5 - 2023.2)
 - 🎓 Hacking Defense, KDMHS (2017.3 - 2020.2)
 
