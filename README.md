@@ -4,7 +4,7 @@
 
 - 🧑🏻‍💻 Founding Engineer at [Aside](https://aside.com) (Mar 2026 - Present)
 - 📖 B.S. in Software, Sejong University (Mar 2020 - Feb 2026)
-  - Summa Cum Laude · GPA 4.27/4.5 (Major GPA 4.43/4.5)
+  - Summa Cum Laude · GPA 4.27/4.5 (Major GPA 4.41/4.5)
   - [En#](https://github.com/orgs/EnsharpSejong)
 - 🚀 Space Operations Unit, Republic of Korea Air Force (May 2021 - Feb 2023)
 - 🎓 Hacking Defense, Korea Digital Media High School (Mar 2017 - Feb 2020)
